@@ -1,0 +1,1 @@
+# serverless-110-cognito-integration
